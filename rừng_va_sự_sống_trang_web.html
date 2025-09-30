@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rừng và Sự Sống — Động vật quý hiếm cần được bảo vệ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Rừng và Sự Sống — Trang giới thiệu về rừng, đa dạng sinh học và các động vật quý hiếm cần được bảo vệ." />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#0ea5a4; --muted:#94a3b8; --glass: rgba(255,255,255,0.04);
+      --maxw:1100px; --radius:14px; font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#071021 0%, #082233 100%);color:#e6eef6;min-height:100vh;line-height:1.6}
+    .container{max-width:var(--maxw);margin:32px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#0369a1);display:flex;align-items:center;justify-content:center;font-weight:800;color:#042027}
+    h1{font-size:1.6rem;margin:0}
+    nav a{color:var(--muted);text-decoration:none;margin-left:16px}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;margin-top:28px;align-items:center}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:var(--radius);padding:20px;box-shadow:0 6px 30px rgba(2,6,23,0.6);}
+    .lead{color: #dff7f6;font-size:1.05rem}
+    .cta{margin-top:16px;display:flex;gap:12px}
+    .btn{background:var(--accent);color:#022;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .stats{display:flex;gap:12px;margin-top:14px}
+    .stat{background:var(--glass);padding:12px;border-radius:10px;text-align:center;min-width:110px}
+    .stat strong{display:block;font-size:1.2rem}
+
+    /* Animals list */
+    .animals{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .animal{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:14px;display:flex;gap:12px;align-items:center}
+    .animal img{width:84px;height:84px;border-radius:8px;object-fit:cover;flex-shrink:0}
+    .animal h3{margin:0 0 6px 0;font-size:1.02rem}
+    .tag{display:inline-block;padding:6px 8px;border-radius:999px;background:rgba(14,165,164,0.12);color:var(--accent);font-weight:600;font-size:0.8rem}
+
+    /* Gallery */
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+
+    /* Responsive */
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.gallery{grid-template-columns:repeat(2,1fr)}.animals{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}}
+    @media (max-width:520px){.logo{width:48px;height:48px}.brand h1{font-size:1rem}.gallery img{height:90px}}
+
+    footer{margin-top:28px;color:var(--muted);font-size:0.9rem;text-align:center;padding:20px 0}
+
+    /* small interactions */
+    .animal:hover{transform:translateY(-6px);transition:all .25s ease}
+    a,img{transition:transform .18s ease}
+    a:hover{transform:translateY(-3px)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>RS</div>
+        <div>
+          <h1>Rừng và Sự Sống</h1>
+          <div style="color:var(--muted);font-size:0.95rem">Bảo tồn rừng — gìn giữ tương lai</div>
+        </div>
+      </div>
+      <nav aria-label="Chuyển hướng trang">
+        <a href="#about">Giới thiệu</a>
+        <a href="#animals">Động vật cần bảo vệ</a>
+        <a href="#action">Hành động</a>
+        <a href="#contact">Liên hệ</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <p class="lead"><strong>Rừng — trái tim của sự sống.</strong> Rừng cung cấp oxy, giữ đất, là nơi cư trú cho hàng nghìn loài. Bảo vệ rừng là bảo vệ tương lai của chúng ta.</p>
+        <div class="cta">
+          <a class="btn" href="#action">Tham gia bảo vệ</a>
+          <a class="btn ghost" href="#animals">Tìm hiểu động vật</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><strong>1.6K+</strong><span style="color:var(--muted)">Loài khảo sát</span></div>
+          <div class="stat"><strong>320</strong><span style="color:var(--muted)">Loài quý hiếm</span></div>
+          <div class="stat"><strong>54</strong><span style="color:var(--muted)">Dự án bảo tồn</span></div>
+        </div>
+
+        <div id="about" style="margin-top:16px;color:var(--muted)">
+          <h2 style="margin:8px 0">Về trang này</h2>
+          <p>Trang nhỏ này giới thiệu vai trò của rừng với cuộc sống và liệt kê một vài động vật quý hiếm đang cần được cộng đồng quan tâm và bảo vệ.</p>
+        </div>
+      </div>
+
+      <aside class="card" style="display:flex;flex-direction:column;gap:12px;align-items:stretch">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=60" alt="Rừng mưa" style="width:100%;height:220px;object-fit:cover;border-radius:10px">
+        <div>
+          <h3 style="margin:0">Lời kêu gọi</h3>
+          <p style="color:var(--muted);margin-top:8px">Hãy đóng góp thời gian, lan tỏa thông tin, và ủng hộ các tổ chức bảo tồn để giữ gìn môi trường sống cho các loài hoang dã.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="animals" class="card" style="margin-top:18px">
+      <h2>Động vật quý hiếm cần được bảo vệ</h2>
+      <p style="color:var(--muted);margin-top:6px">Dưới đây là một số loài tiêu biểu — mỗi thẻ có một mô tả ngắn và hành động bạn có thể làm để giúp.</p>
+
+      <div class="animals" aria-live="polite">
+        <article class="animal">
+          <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=600&q=60" alt="Hổ"/>
+          <div>
+            <div class="tag">Hổ (Panthera tigris)</div>
+            <h3>Hổ</h3>
+            <p style="margin:6px 0;color:var(--muted);font-size:0.92rem">Đối mặt với mất môi trường sống và săn bắt trái phép. Hỗ trợ vườn quốc gia, chống buôn bán động vật hoang dã.</p>
+          </div>
+        </article>
+
+        <article class="animal">
+          <img src="https://images.unsplash.com/photo-1537151625747-768eb6cf92b6?auto=format&fit=crop&w=600&q=60" alt="Voọc chà vá chân nâu"/>
+          <div>
+            <div class="tag">Voọc</div>
+            <h3>Voọc chà vá chân nâu</h3>
+            <p style="margin:6px 0;color:var(--muted);font-size:0.92rem">Loài linh trưởng dễ tổn thương ở các rừng Việt Nam — cần bảo vệ mái rừng và chống săn bắt.</p>
+          </div>
+        </article>
+
+        <article class="animal">
+          <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=600&q=60" alt="Rùa biển"/>
+          <div>
+            <div class="tag">Rùa biển</div>
+            <h3>Rùa biển</h3>
+            <p style="margin:6px 0;color:var(--muted);font-size:0.92rem">Mất môi trường bãi đẻ, đánh bắt vô ý. Tham gia dọn rác bãi biển và chương trình cứu hộ.</p>
+          </div>
+        </article>
+
+        <article class="animal">
+          <img src="https://images.unsplash.com/photo-1470167290877-7d2b43c5f0e8?auto=format&fit=crop&w=600&q=60" alt="Cá sấu"/>
+          <div>
+            <div class="tag">Cá sấu</div>
+            <h3>Cá sấu nước ngọt</h3>
+            <p style="margin:6px 0;color:var(--muted);font-size:0.92rem">Bị suy giảm do ô nhiễm và mất vùng đất ngập nước. Bảo vệ hệ sinh thái vùng ngập nước là cần thiết.</p>
+          </div>
+        </article>
+
+        <article class="animal">
+          <img src="https://images.unsplash.com/photo-1552410260-2aa3f03d7a9a?auto=format&fit=crop&w=600&q=60" alt="Chim"/>
+          <div>
+            <div class="tag">Chim</div>
+            <h3>Chim bản địa</h3>
+            <p style="margin:6px 0;color:var(--muted);font-size:0.92rem">Nhiều loài chim mất ổn do phá rừng. Hãy trồng cây bản địa và bảo vệ vùng đất ngập nước.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <div style="margin-top:18px">
+        <h3>Hành động bạn có thể làm</h3>
+        <ul style="color:var(--muted)">
+          <li>Ủng hộ các tổ chức bảo tồn, tham gia các chương trình trồng rừng.</li>
+          <li>Giảm tiêu thụ sản phẩm gây phá rừng (giấy không tái chế, gỗ lậu).</li>
+          <li>Lan tỏa kiến thức — chia sẻ thông tin và tôn trọng luật bảo tồn.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="gallery" class="card" style="margin-top:18px">
+      <h2>Hình ảnh rừng</h2>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" alt="rừng sương mù"/>
+        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=60" alt="lá rừng gần"/>
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=60" alt="đường mòn rừng"/>
+      </div>
+    </section>
+
+    <section id="action" class="card" style="margin-top:18px">
+      <h2>Tham gia hành động</h2>
+      <p style="color:var(--muted)">Bạn có thể bắt đầu từ việc nhỏ: tham gia dọn rác, học về loài bản địa, hoặc đóng góp cho các tổ chức bảo tồn uy tín.</p>
+      <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+        <a class="btn" href="#contact">Tình nguyện</a>
+        <a class="btn ghost" href="#">Ủng hộ tài chính</a>
+        <a class="btn ghost" href="#">Chia sẻ</a>
+      </div>
+    </section>
+
+    <section id="contact" class="card" style="margin-top:18px;display:grid;grid-template-columns:1fr 320px;gap:16px;align-items:start">
+      <div>
+        <h2>Liên hệ & Tài nguyên</h2>
+        <p style="color:var(--muted)">Bạn muốn biết thêm hoặc kết nối với nhóm bảo tồn? Gửi thông tin bên dưới — (mẫu là minh họa, không gửi đi thực tế).</p>
+        <form onsubmit="event.preventDefault();alert('Cảm ơn! Mẫu chỉ là minh họa.');" style="margin-top:12px;display:flex;flex-direction:column;gap:8px">
+          <input type="text" placeholder="Họ và tên" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit" required>
+          <input type="email" placeholder="Email" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit" required>
+          <textarea placeholder="Bạn muốn đóng góp/ hỏi gì?" rows="4" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"></textarea>
+          <button class="btn" type="submit">Gửi</button>
+        </form>
+      </div>
+
+      <aside style="background:var(--glass);padding:14px;border-radius:10px;color:var(--muted)">
+        <h3 style="margin-top:0">Tài nguyên nhanh</h3>
+        <ul>
+          <li>Danh sách tổ chức bảo tồn trong nước</li>
+          <li>Hướng dẫn trồng cây bản địa</li>
+          <li>Hệ thống cảnh báo săn bắt trái phép</li>
+        </ul>
+      </aside>
+    </section>
+
+    <footer>
+      &copy; <span id="year"></span> Rừng và Sự Sống — Thiết kế & nội dung minh họa. Liên hệ để mở rộng nội dung.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
